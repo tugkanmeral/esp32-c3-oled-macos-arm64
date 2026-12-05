@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Build artifacts
+build/
+*.bin
+*.elf
+*.map
+*.hex
+
+# Editor temporary files
+.vscode/
+*.swp
+*~
